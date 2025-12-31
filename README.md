@@ -33,19 +33,16 @@ Prima di iniziare, assicurati di avere installato:
 
 🚀 Installazione
 
-    Clona il repository:
-    Bash
-
-git clone https://github.com/tuo-username/stalker-dashboard.git
-cd stalker-dashboard
+   Clona il repository:
+    
+    git clone https://github.com/tuo-username/stalker-dashboard.git
+    cd stalker-dashboard
 
 Installa le dipendenze:
-Bash
 
-pip install textual requests
+    pip install requests
 
 Avvia l'applicazione:
-Bash
 
     python main.py
 
