@@ -138,14 +138,14 @@ class StalkerDashboard(App):
     .mode-btn.-active { color: cyan; text-style: bold; border-bottom: solid cyan; }
     #content-area { width: 35%; border-right: solid #222; }
     #search-box { margin: 0 1; border: none; background: #1a1a20; color: white; }
-    #details-area { width: 43%; background: #0d0d0f; padding: 1; }
+    #details-area { width: 100%; background: #0d0d0f; padding: 1; }
     .section-header { background: #1a1a20; color: cyan; padding: 0 1; text-style: bold; height: 1; margin-bottom: 1; }
     ListView { background: transparent; }
     ListItem { padding: 0 1; color: #aaa; }
     ListItem.-highlight { background: #20202a; color: cyan; text-style: bold; }
     #details-title { text-style: bold; color: white; margin-bottom: 1; border-bottom: solid cyan; }
-    #details-body { color: #ccc; }
-    #play-button { width: 100%; background: #2a2; color: white; text-style: bold; margin-top: 1; display: none; }
+    #details-body { color: #ccc; width: 50%}
+    #play-button { width: 50%; background: #2a2; color: white; text-style: bold; margin-top: 1; display: none; }
     #play-button.visible { display: block; }
     #log-console { height: 1; dock: bottom; background: #000; color: #444; }
     """
